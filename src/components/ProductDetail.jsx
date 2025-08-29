@@ -20,13 +20,13 @@ export default function ProductDetail() {
       />
       <div className="flex flex-col justify-center">
         <h2 className="text-3xl font-bold mb-4 text-gray-900">{product.title}</h2>
-        <p className="text-2xl font-semibold text-green-600 mb-3">
+        <p className="text-2xl font-semibold text-green-900 mb-3">
           ${product.price}
         </p>
         <p className="text-gray-700 mb-6">{product.description}</p>
         <button
           onClick={() => dispatch(addToCart(product))}
-          className="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition w-fit"
+          className="bg-blue-900 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition w-fit"
         >
           Add to Cart
         </button>
