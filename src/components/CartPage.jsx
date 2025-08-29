@@ -9,7 +9,7 @@ const CartItem = React.memo(function CartItem({ item, onRemove, onIncrement, onD
       <div className="flex items-center gap-4">
         <img src={item.image} alt={item.title} className="w-16 h-16 object-contain" loading="lazy" />
         <div>
-          <h3 className="font-semibold">{item.title}</h3>
+          <h3 className="font-semibold">{item.title} </h3>
           <p>${item.price}</p>
         </div>
       </div>

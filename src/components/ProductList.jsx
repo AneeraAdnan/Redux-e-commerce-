@@ -1,7 +1,7 @@
 import React, { useState, useMemo, useEffect } from "react";
 import { useSelector, useDispatch } from "react-redux";
 import { fetchProducts } from "../features/products/productSlice";
-import { Link } from "react-router-dom"; 
+import { Link } from "react-router-dom";
 
 export default function ProductList() {
   const dispatch = useDispatch();
@@ -9,13 +9,11 @@ export default function ProductList() {
   const [currentPage, setCurrentPage] = useState(1);
   const itemsPerPage = 6;
 
-
   useEffect(() => {
     if (status === "idle") {
       dispatch(fetchProducts());
     }
   }, [status, dispatch]);
-
 
   const paginatedItems = useMemo(() => {
     const start = (currentPage - 1) * itemsPerPage;
@@ -52,7 +50,6 @@ export default function ProductList() {
         ))}
       </div>
 
-  
       {items.length > 0 && (
         <div className="flex justify-center gap-2 mt-4">
           <button
